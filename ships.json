@@ -4,106 +4,6 @@
     "bogaz": "ÇANAKKALE",
     "yon": "GÜNEY-KUZEY",
     "hareket": "PLAN. GEÇİŞ",
-    "planlama": "PLAN. GEÇİŞ 15.12.26 23:50",
-    "name": "MSC ORCHESTRA",
-    "len": "293,8",
-    "length": 293.8,
-    "type": "PASSENGER",
-    "pilotReq": "Evet",
-    "pilotRequired": true,
-    "tug": "Hayır",
-    "tugRequired": false,
-    "sp2": "15.12.26",
-    "sp1": "15.12.26",
-    "time": "2026-12-15T23:50:00.000Z",
-    "timestamp": 1797378600000,
-    "scrapedAt": "2026-12-15T21:11:12.075Z"
-  },
-  {
-    "source": "KEGM",
-    "bogaz": "ÇANAKKALE",
-    "yon": "GÜNEY-KUZEY",
-    "hareket": "PLAN. GEÇİŞ",
-    "planlama": "PLAN. GEÇİŞ 16.12.26 00:15",
-    "name": "FRISIAN INO",
-    "len": "87,5",
-    "length": 87.5,
-    "type": "GENERAL CARGO",
-    "pilotReq": "Hayır",
-    "pilotRequired": false,
-    "tug": "Hayır",
-    "tugRequired": false,
-    "sp2": "15.12.26",
-    "sp1": "11.12.26",
-    "time": "2026-12-16T00:15:00.000Z",
-    "timestamp": 1797380100000,
-    "scrapedAt": "2026-12-15T21:11:12.078Z"
-  },
-  {
-    "source": "KEGM",
-    "bogaz": "ÇANAKKALE",
-    "yon": "GÜNEY-KUZEY",
-    "hareket": "PLAN. GEÇİŞ",
-    "planlama": "PLAN. GEÇİŞ 16.12.26 00:30",
-    "name": "DESERT OAK",
-    "len": "127,9",
-    "length": 127.9,
-    "type": "CHEMICAL TANKER",
-    "pilotReq": "Evet",
-    "pilotRequired": true,
-    "tug": "Hayır",
-    "tugRequired": false,
-    "sp2": "15.12.26",
-    "sp1": "10.12.26",
-    "time": "2026-12-16T00:30:00.000Z",
-    "timestamp": 1797381000000,
-    "scrapedAt": "2026-12-15T21:11:12.080Z"
-  },
-  {
-    "source": "KEGM",
-    "bogaz": "ÇANAKKALE",
-    "yon": "GÜNEY-KUZEY",
-    "hareket": "PLAN. GEÇİŞ",
-    "planlama": "PLAN. GEÇİŞ 16.12.26 01:15",
-    "name": "G ATLANTIC",
-    "len": "225",
-    "length": 225,
-    "type": "GENERAL CARGO",
-    "pilotReq": "Evet",
-    "pilotRequired": true,
-    "tug": "Hayır",
-    "tugRequired": false,
-    "sp2": "15.12.26",
-    "sp1": "13.12.26",
-    "time": "2026-12-16T01:15:00.000Z",
-    "timestamp": 1797383700000,
-    "scrapedAt": "2026-12-15T21:11:12.083Z"
-  },
-  {
-    "source": "KEGM",
-    "bogaz": "ÇANAKKALE",
-    "yon": "GÜNEY-KUZEY",
-    "hareket": "PLAN. GEÇİŞ",
-    "planlama": "PLAN. GEÇİŞ 16.12.26 01:45",
-    "name": "BTG APO",
-    "len": "229",
-    "length": 229,
-    "type": "GENERAL CARGO",
-    "pilotReq": "Evet",
-    "pilotRequired": true,
-    "tug": "Hayır",
-    "tugRequired": false,
-    "sp2": "15.12.26",
-    "sp1": "11.12.26",
-    "time": "2026-12-16T01:45:00.000Z",
-    "timestamp": 1797385500000,
-    "scrapedAt": "2026-12-15T21:11:12.087Z"
-  },
-  {
-    "source": "KEGM",
-    "bogaz": "ÇANAKKALE",
-    "yon": "GÜNEY-KUZEY",
-    "hareket": "PLAN. GEÇİŞ",
     "planlama": "PLAN. GEÇİŞ 16.12.26 02:15",
     "name": "LUCKY GRACE",
     "len": "234,88",
@@ -117,7 +17,47 @@
     "sp1": "11.12.26",
     "time": "2026-12-16T02:15:00.000Z",
     "timestamp": 1797387300000,
-    "scrapedAt": "2026-12-15T21:11:12.090Z"
+    "scrapedAt": "2026-12-15T23:15:20.149Z"
+  },
+  {
+    "source": "KEGM",
+    "bogaz": "ÇANAKKALE",
+    "yon": "GÜNEY-KUZEY",
+    "hareket": "PLAN. GEÇİŞ",
+    "planlama": "PLAN. GEÇİŞ 16.12.26 04:30",
+    "name": "SUAT KARABEKIR",
+    "len": "100,31",
+    "length": 100.31,
+    "type": "GENERAL CARGO",
+    "pilotReq": "Evet",
+    "pilotRequired": true,
+    "tug": "Hayır",
+    "tugRequired": false,
+    "sp2": "16.12.26",
+    "sp1": "14.12.26",
+    "time": "2026-12-16T04:30:00.000Z",
+    "timestamp": 1797395400000,
+    "scrapedAt": "2026-12-15T23:15:20.152Z"
+  },
+  {
+    "source": "KEGM",
+    "bogaz": "ÇANAKKALE",
+    "yon": "GÜNEY-KUZEY",
+    "hareket": "PLAN. GEÇİŞ",
+    "planlama": "PLAN. GEÇİŞ 16.12.26 05:00",
+    "name": "ULTRAMED",
+    "len": "149,53",
+    "length": 149.53,
+    "type": "BULK CARRIER",
+    "pilotReq": "Evet",
+    "pilotRequired": true,
+    "tug": "Hayır",
+    "tugRequired": false,
+    "sp2": "16.12.26",
+    "sp1": "12.12.26",
+    "time": "2026-12-16T05:00:00.000Z",
+    "timestamp": 1797397200000,
+    "scrapedAt": "2026-12-15T23:15:20.154Z"
   },
   {
     "source": "KEGM",
@@ -137,7 +77,7 @@
     "sp1": "08.12.26",
     "time": "2026-12-11T12:58:00.000Z",
     "timestamp": 1796993880000,
-    "scrapedAt": "2026-12-15T21:11:14.500Z"
+    "scrapedAt": "2026-12-15T23:15:22.534Z"
   },
   {
     "source": "KEGM",
@@ -157,7 +97,7 @@
     "sp1": "11.12.26",
     "time": "2026-12-11T21:49:00.000Z",
     "timestamp": 1797025740000,
-    "scrapedAt": "2026-12-15T21:11:14.502Z"
+    "scrapedAt": "2026-12-15T23:15:22.536Z"
   },
   {
     "source": "KEGM",
@@ -177,7 +117,7 @@
     "sp1": "11.12.26",
     "time": "2026-12-12T17:59:00.000Z",
     "timestamp": 1797098340000,
-    "scrapedAt": "2026-12-15T21:11:14.505Z"
+    "scrapedAt": "2026-12-15T23:15:22.539Z"
   },
   {
     "source": "KEGM",
@@ -197,7 +137,7 @@
     "sp1": "03.12.26",
     "time": "2026-12-12T22:20:00.000Z",
     "timestamp": 1797114000000,
-    "scrapedAt": "2026-12-15T21:11:14.508Z"
+    "scrapedAt": "2026-12-15T23:15:22.541Z"
   },
   {
     "source": "KEGM",
@@ -217,7 +157,7 @@
     "sp1": "11.12.26",
     "time": "2026-12-13T19:30:00.000Z",
     "timestamp": 1797190200000,
-    "scrapedAt": "2026-12-15T21:11:14.510Z"
+    "scrapedAt": "2026-12-15T23:15:22.544Z"
   },
   {
     "source": "KEGM",
@@ -237,7 +177,7 @@
     "sp1": "13.12.26",
     "time": "2026-12-14T04:53:00.000Z",
     "timestamp": 1797223980000,
-    "scrapedAt": "2026-12-15T21:11:14.513Z"
+    "scrapedAt": "2026-12-15T23:15:22.546Z"
   },
   {
     "source": "KEGM",
@@ -257,7 +197,7 @@
     "sp1": "13.12.26",
     "time": "2026-12-14T06:42:00.000Z",
     "timestamp": 1797230520000,
-    "scrapedAt": "2026-12-15T21:11:14.516Z"
+    "scrapedAt": "2026-12-15T23:15:22.548Z"
   },
   {
     "source": "KEGM",
@@ -277,7 +217,7 @@
     "sp1": "12.12.26",
     "time": "2026-12-14T13:15:00.000Z",
     "timestamp": 1797254100000,
-    "scrapedAt": "2026-12-15T21:11:14.518Z"
+    "scrapedAt": "2026-12-15T23:15:22.550Z"
   },
   {
     "source": "KEGM",
@@ -297,7 +237,7 @@
     "sp1": "13.12.26",
     "time": "2026-12-14T16:15:00.000Z",
     "timestamp": 1797264900000,
-    "scrapedAt": "2026-12-15T21:11:14.520Z"
+    "scrapedAt": "2026-12-15T23:15:22.553Z"
   },
   {
     "source": "KEGM",
@@ -317,7 +257,7 @@
     "sp1": "13.12.26",
     "time": "2026-12-14T16:44:00.000Z",
     "timestamp": 1797266640000,
-    "scrapedAt": "2026-12-15T21:11:14.523Z"
+    "scrapedAt": "2026-12-15T23:15:22.555Z"
   },
   {
     "source": "KEGM",
@@ -337,7 +277,7 @@
     "sp1": "13.12.26",
     "time": "2026-12-15T02:41:00.000Z",
     "timestamp": 1797302460000,
-    "scrapedAt": "2026-12-15T21:11:14.525Z"
+    "scrapedAt": "2026-12-15T23:15:22.557Z"
   },
   {
     "source": "KEGM",
@@ -357,7 +297,7 @@
     "sp1": "12.12.26",
     "time": "2026-12-15T05:35:00.000Z",
     "timestamp": 1797312900000,
-    "scrapedAt": "2026-12-15T21:11:14.527Z"
+    "scrapedAt": "2026-12-15T23:15:22.560Z"
   },
   {
     "source": "KEGM",
@@ -377,7 +317,7 @@
     "sp1": "14.12.26",
     "time": "2026-12-15T05:39:00.000Z",
     "timestamp": 1797313140000,
-    "scrapedAt": "2026-12-15T21:11:14.529Z"
+    "scrapedAt": "2026-12-15T23:15:22.562Z"
   },
   {
     "source": "KEGM",
@@ -397,7 +337,7 @@
     "sp1": "08.12.26",
     "time": "2026-12-15T18:09:00.000Z",
     "timestamp": 1797358140000,
-    "scrapedAt": "2026-12-15T21:11:14.530Z"
+    "scrapedAt": "2026-12-15T23:15:22.564Z"
   },
   {
     "source": "KEGM",
@@ -417,7 +357,7 @@
     "sp1": "08.12.26",
     "time": "2026-12-15T21:10:00.000Z",
     "timestamp": 1797369000000,
-    "scrapedAt": "2026-12-15T21:11:14.532Z"
+    "scrapedAt": "2026-12-15T23:15:22.566Z"
   },
   {
     "source": "KEGM",
@@ -437,7 +377,7 @@
     "sp1": "14.12.26",
     "time": "2026-12-15T23:16:00.000Z",
     "timestamp": 1797376560000,
-    "scrapedAt": "2026-12-15T21:11:14.534Z"
+    "scrapedAt": "2026-12-15T23:15:22.568Z"
   },
   {
     "source": "KEGM",
@@ -457,7 +397,7 @@
     "sp1": "14.12.26",
     "time": "2026-12-15T23:17:00.000Z",
     "timestamp": 1797376620000,
-    "scrapedAt": "2026-12-15T21:11:14.536Z"
+    "scrapedAt": "2026-12-15T23:15:22.570Z"
   },
   {
     "source": "KEGM",
@@ -477,7 +417,7 @@
     "sp1": "",
     "time": "2026-12-09T08:50:00.000Z",
     "timestamp": 1796806200000,
-    "scrapedAt": "2026-12-15T21:11:17.739Z"
+    "scrapedAt": "2026-12-15T23:15:24.782Z"
   },
   {
     "source": "KEGM",
@@ -497,7 +437,7 @@
     "sp1": "08.12.26",
     "time": "2026-12-10T00:20:00.000Z",
     "timestamp": 1796862000000,
-    "scrapedAt": "2026-12-15T21:11:17.742Z"
+    "scrapedAt": "2026-12-15T23:15:24.784Z"
   },
   {
     "source": "KEGM",
@@ -517,27 +457,7 @@
     "sp1": "14.12.26",
     "time": "2026-12-15T21:30:00.000Z",
     "timestamp": 1797370200000,
-    "scrapedAt": "2026-12-15T21:11:17.744Z"
-  },
-  {
-    "source": "KEGM",
-    "bogaz": "ÇANAKKALE",
-    "yon": "GÜNEY-KUZEY",
-    "hareket": "BOĞAZDA",
-    "planlama": "BOĞAZDA 15.12.26 21:45",
-    "name": "DIONYSSIS A",
-    "len": "146,4",
-    "length": 146.4,
-    "type": "CONTAINER",
-    "pilotReq": "Hayır",
-    "pilotRequired": false,
-    "tug": "Hayır",
-    "tugRequired": false,
-    "sp2": "15.12.26",
-    "sp1": "15.12.26",
-    "time": "2026-12-15T21:45:00.000Z",
-    "timestamp": 1797371100000,
-    "scrapedAt": "2026-12-15T21:11:17.746Z"
+    "scrapedAt": "2026-12-15T23:15:24.787Z"
   },
   {
     "source": "KEGM",
@@ -557,7 +477,7 @@
     "sp1": "12.12.26",
     "time": "2026-12-15T22:42:00.000Z",
     "timestamp": 1797374520000,
-    "scrapedAt": "2026-12-15T21:11:17.747Z"
+    "scrapedAt": "2026-12-15T23:15:24.789Z"
   },
   {
     "source": "KEGM",
@@ -577,7 +497,7 @@
     "sp1": "15.12.26",
     "time": "2026-12-15T23:24:00.000Z",
     "timestamp": 1797377040000,
-    "scrapedAt": "2026-12-15T21:11:17.749Z"
+    "scrapedAt": "2026-12-15T23:15:24.791Z"
   },
   {
     "source": "KEGM",
@@ -597,127 +517,87 @@
     "sp1": "15.12.26",
     "time": "2026-12-16T00:01:00.000Z",
     "timestamp": 1797379260000,
-    "scrapedAt": "2026-12-15T21:11:17.751Z"
+    "scrapedAt": "2026-12-15T23:15:24.792Z"
   },
   {
     "source": "KEGM",
     "bogaz": "ÇANAKKALE",
-    "yon": "KUZEY-GÜNEY",
-    "hareket": "PLAN. GEÇİŞ",
-    "planlama": "PLAN. GEÇİŞ 15.12.26 01:15",
-    "name": "LODESTAR ADVENTURE",
-    "len": "136,4",
-    "length": 136.4,
-    "type": "CONTAINER",
+    "yon": "GÜNEY-KUZEY",
+    "hareket": "BOĞAZDA",
+    "planlama": "BOĞAZDA 16.12.26 00:30",
+    "name": "DESERT OAK",
+    "len": "127,9",
+    "length": 127.9,
+    "type": "CHEMICAL TANKER",
     "pilotReq": "Evet",
     "pilotRequired": true,
     "tug": "Hayır",
     "tugRequired": false,
     "sp2": "15.12.26",
-    "sp1": "15.12.26",
-    "time": "2026-12-15T01:15:00.000Z",
-    "timestamp": 1797297300000,
-    "scrapedAt": "2026-12-15T21:11:20.235Z"
-  },
-  {
-    "source": "KEGM",
-    "bogaz": "ÇANAKKALE",
-    "yon": "KUZEY-GÜNEY",
-    "hareket": "PLAN. GEÇİŞ",
-    "planlama": "PLAN. GEÇİŞ 15.12.26 23:59",
-    "name": "MED BEYKOZ",
-    "len": "202,8",
-    "length": 202.8,
-    "type": "CONTAINER",
-    "pilotReq": "Evet",
-    "pilotRequired": true,
-    "tug": "Hayır",
-    "tugRequired": false,
-    "sp2": "15.12.26",
-    "sp1": "15.12.26",
-    "time": "2026-12-15T23:59:00.000Z",
-    "timestamp": 1797379140000,
-    "scrapedAt": "2026-12-15T21:11:20.237Z"
-  },
-  {
-    "source": "KEGM",
-    "bogaz": "ÇANAKKALE",
-    "yon": "KUZEY-GÜNEY",
-    "hareket": "PLAN. GEÇİŞ",
-    "planlama": "PLAN. GEÇİŞ 16.12.26 00:30",
-    "name": "ANNIE B",
-    "len": "222,14",
-    "length": 222.14,
-    "type": "CONTAINER",
-    "pilotReq": "Evet",
-    "pilotRequired": true,
-    "tug": "Hayır",
-    "tugRequired": false,
-    "sp2": "15.12.26",
-    "sp1": "15.12.26",
+    "sp1": "10.12.26",
     "time": "2026-12-16T00:30:00.000Z",
     "timestamp": 1797381000000,
-    "scrapedAt": "2026-12-15T21:11:20.240Z"
+    "scrapedAt": "2026-12-15T23:15:24.794Z"
   },
   {
     "source": "KEGM",
     "bogaz": "ÇANAKKALE",
-    "yon": "KUZEY-GÜNEY",
-    "hareket": "PLAN. GEÇİŞ",
-    "planlama": "PLAN. GEÇİŞ 16.12.26 00:45",
-    "name": "GOLDEN NOUR",
-    "len": "177,48",
-    "length": 177.48,
+    "yon": "GÜNEY-KUZEY",
+    "hareket": "BOĞAZDA",
+    "planlama": "BOĞAZDA 16.12.26 00:45",
+    "name": "FRISIAN INO",
+    "len": "87,5",
+    "length": 87.5,
     "type": "GENERAL CARGO",
     "pilotReq": "Hayır",
     "pilotRequired": false,
     "tug": "Hayır",
     "tugRequired": false,
     "sp2": "15.12.26",
-    "sp1": "15.12.26",
+    "sp1": "11.12.26",
     "time": "2026-12-16T00:45:00.000Z",
     "timestamp": 1797381900000,
-    "scrapedAt": "2026-12-15T21:11:20.241Z"
+    "scrapedAt": "2026-12-15T23:15:24.796Z"
   },
   {
     "source": "KEGM",
     "bogaz": "ÇANAKKALE",
-    "yon": "KUZEY-GÜNEY",
-    "hareket": "PLAN. GEÇİŞ",
-    "planlama": "PLAN. GEÇİŞ 16.12.26 01:00",
-    "name": "KING ISLAND",
-    "len": "177",
-    "length": 177,
-    "type": "BULK CARRIER",
-    "pilotReq": "Evet",
-    "pilotRequired": true,
-    "tug": "Hayır",
-    "tugRequired": false,
-    "sp2": "15.12.26",
-    "sp1": "15.12.26",
-    "time": "2026-12-16T01:00:00.000Z",
-    "timestamp": 1797382800000,
-    "scrapedAt": "2026-12-15T21:11:20.243Z"
-  },
-  {
-    "source": "KEGM",
-    "bogaz": "ÇANAKKALE",
-    "yon": "KUZEY-GÜNEY",
-    "hareket": "PLAN. GEÇİŞ",
-    "planlama": "PLAN. GEÇİŞ 16.12.26 02:00",
-    "name": "STELIOS B",
-    "len": "196",
-    "length": 196,
+    "yon": "GÜNEY-KUZEY",
+    "hareket": "BOĞAZDA",
+    "planlama": "BOĞAZDA 16.12.26 01:15",
+    "name": "G ATLANTIC",
+    "len": "225",
+    "length": 225,
     "type": "GENERAL CARGO",
     "pilotReq": "Evet",
     "pilotRequired": true,
     "tug": "Hayır",
     "tugRequired": false,
     "sp2": "15.12.26",
-    "sp1": "14.12.26",
-    "time": "2026-12-16T02:00:00.000Z",
-    "timestamp": 1797386400000,
-    "scrapedAt": "2026-12-15T21:11:20.245Z"
+    "sp1": "13.12.26",
+    "time": "2026-12-16T01:15:00.000Z",
+    "timestamp": 1797383700000,
+    "scrapedAt": "2026-12-15T23:15:24.799Z"
+  },
+  {
+    "source": "KEGM",
+    "bogaz": "ÇANAKKALE",
+    "yon": "GÜNEY-KUZEY",
+    "hareket": "BOĞAZDA",
+    "planlama": "BOĞAZDA 16.12.26 01:45",
+    "name": "BTG APO",
+    "len": "229",
+    "length": 229,
+    "type": "GENERAL CARGO",
+    "pilotReq": "Evet",
+    "pilotRequired": true,
+    "tug": "Hayır",
+    "tugRequired": false,
+    "sp2": "15.12.26",
+    "sp1": "11.12.26",
+    "time": "2026-12-16T01:45:00.000Z",
+    "timestamp": 1797385500000,
+    "scrapedAt": "2026-12-15T23:15:24.800Z"
   },
   {
     "source": "KEGM",
@@ -737,7 +617,7 @@
     "sp1": "15.12.26",
     "time": "2026-12-16T03:00:00.000Z",
     "timestamp": 1797390000000,
-    "scrapedAt": "2026-12-15T21:11:20.247Z"
+    "scrapedAt": "2026-12-15T23:15:27.854Z"
   },
   {
     "source": "KEGM",
@@ -757,7 +637,67 @@
     "sp1": "15.12.26",
     "time": "2026-12-16T04:45:00.000Z",
     "timestamp": 1797396300000,
-    "scrapedAt": "2026-12-15T21:11:20.248Z"
+    "scrapedAt": "2026-12-15T23:15:27.858Z"
+  },
+  {
+    "source": "KEGM",
+    "bogaz": "ÇANAKKALE",
+    "yon": "KUZEY-GÜNEY",
+    "hareket": "PLAN. GEÇİŞ",
+    "planlama": "PLAN. GEÇİŞ 16.12.26 05:15",
+    "name": "ENDURANCE",
+    "len": "134,58",
+    "length": 134.58,
+    "type": "CONTAINER",
+    "pilotReq": "Evet",
+    "pilotRequired": true,
+    "tug": "Hayır",
+    "tugRequired": false,
+    "sp2": "15.12.26",
+    "sp1": "15.12.26",
+    "time": "2026-12-16T05:15:00.000Z",
+    "timestamp": 1797398100000,
+    "scrapedAt": "2026-12-15T23:15:27.859Z"
+  },
+  {
+    "source": "KEGM",
+    "bogaz": "ÇANAKKALE",
+    "yon": "KUZEY-GÜNEY",
+    "hareket": "PLAN. GEÇİŞ",
+    "planlama": "PLAN. GEÇİŞ 16.12.26 05:45",
+    "name": "VENUS STAR",
+    "len": "229",
+    "length": 229,
+    "type": "GENERAL CARGO",
+    "pilotReq": "Evet",
+    "pilotRequired": true,
+    "tug": "Hayır",
+    "tugRequired": false,
+    "sp2": "15.12.26",
+    "sp1": "14.12.26",
+    "time": "2026-12-16T05:45:00.000Z",
+    "timestamp": 1797399900000,
+    "scrapedAt": "2026-12-15T23:15:27.861Z"
+  },
+  {
+    "source": "KEGM",
+    "bogaz": "ÇANAKKALE",
+    "yon": "KUZEY-GÜNEY",
+    "hareket": "PLAN. GEÇİŞ",
+    "planlama": "PLAN. GEÇİŞ 16.12.26 06:00",
+    "name": "VIRGO STELLAR",
+    "len": "189,99",
+    "length": 189.99,
+    "type": "BULK CARRIER",
+    "pilotReq": "Hayır",
+    "pilotRequired": false,
+    "tug": "Hayır",
+    "tugRequired": false,
+    "sp2": "15.12.26",
+    "sp1": "15.12.26",
+    "time": "2026-12-16T06:00:00.000Z",
+    "timestamp": 1797400800000,
+    "scrapedAt": "2026-12-15T23:15:27.864Z"
   },
   {
     "source": "KEGM",
@@ -777,7 +717,27 @@
     "sp1": "15.12.26",
     "time": "2026-12-16T06:15:00.000Z",
     "timestamp": 1797401700000,
-    "scrapedAt": "2026-12-15T21:11:20.251Z"
+    "scrapedAt": "2026-12-15T23:15:27.865Z"
+  },
+  {
+    "source": "KEGM",
+    "bogaz": "ÇANAKKALE",
+    "yon": "KUZEY-GÜNEY",
+    "hareket": "PLAN. GEÇİŞ",
+    "planlama": "PLAN. GEÇİŞ 16.12.26 06:30",
+    "name": "ISLAND STAR",
+    "len": "103,56",
+    "length": 103.56,
+    "type": "BULK CARRIER",
+    "pilotReq": "Hayır",
+    "pilotRequired": false,
+    "tug": "Hayır",
+    "tugRequired": false,
+    "sp2": "15.12.26",
+    "sp1": "15.12.26",
+    "time": "2026-12-16T06:30:00.000Z",
+    "timestamp": 1797402600000,
+    "scrapedAt": "2026-12-15T23:15:27.867Z"
   },
   {
     "source": "KEGM",
@@ -797,7 +757,7 @@
     "sp1": "11.12.26",
     "time": "2026-12-16T08:15:00.000Z",
     "timestamp": 1797408900000,
-    "scrapedAt": "2026-12-15T21:11:20.252Z"
+    "scrapedAt": "2026-12-15T23:15:27.869Z"
   },
   {
     "source": "KEGM",
@@ -817,7 +777,7 @@
     "sp1": "12.12.26",
     "time": "2026-12-16T09:15:00.000Z",
     "timestamp": 1797412500000,
-    "scrapedAt": "2026-12-15T21:11:20.254Z"
+    "scrapedAt": "2026-12-15T23:15:27.871Z"
   },
   {
     "source": "KEGM",
@@ -837,7 +797,7 @@
     "sp1": "11.12.26",
     "time": "2026-12-16T10:15:00.000Z",
     "timestamp": 1797416100000,
-    "scrapedAt": "2026-12-15T21:11:20.255Z"
+    "scrapedAt": "2026-12-15T23:15:27.873Z"
   },
   {
     "source": "KEGM",
@@ -857,7 +817,7 @@
     "sp1": "13.12.26",
     "time": "2026-12-16T11:15:00.000Z",
     "timestamp": 1797419700000,
-    "scrapedAt": "2026-12-15T21:11:20.257Z"
+    "scrapedAt": "2026-12-15T23:15:27.875Z"
   },
   {
     "source": "KEGM",
@@ -877,7 +837,7 @@
     "sp1": "13.12.26",
     "time": "2026-12-16T12:15:00.000Z",
     "timestamp": 1797423300000,
-    "scrapedAt": "2026-12-15T21:11:20.258Z"
+    "scrapedAt": "2026-12-15T23:15:27.877Z"
   },
   {
     "source": "KEGM",
@@ -897,7 +857,7 @@
     "sp1": "10.12.26",
     "time": "2026-12-16T13:15:00.000Z",
     "timestamp": 1797426900000,
-    "scrapedAt": "2026-12-15T21:11:20.260Z"
+    "scrapedAt": "2026-12-15T23:15:27.879Z"
   },
   {
     "source": "KEGM",
@@ -917,7 +877,7 @@
     "sp1": "11.12.26",
     "time": "2026-12-16T14:15:00.000Z",
     "timestamp": 1797430500000,
-    "scrapedAt": "2026-12-15T21:11:20.261Z"
+    "scrapedAt": "2026-12-15T23:15:27.881Z"
   },
   {
     "source": "KEGM",
@@ -937,7 +897,7 @@
     "sp1": "14.12.26",
     "time": "2026-12-16T15:15:00.000Z",
     "timestamp": 1797434100000,
-    "scrapedAt": "2026-12-15T21:11:20.263Z"
+    "scrapedAt": "2026-12-15T23:15:27.883Z"
   },
   {
     "source": "KEGM",
@@ -957,7 +917,7 @@
     "sp1": "14.12.26",
     "time": "2026-12-14T18:35:00.000Z",
     "timestamp": 1797273300000,
-    "scrapedAt": "2026-12-15T21:11:22.509Z"
+    "scrapedAt": "2026-12-15T23:15:30.583Z"
   },
   {
     "source": "KEGM",
@@ -977,7 +937,7 @@
     "sp1": "14.12.26",
     "time": "2026-12-14T19:24:00.000Z",
     "timestamp": 1797276240000,
-    "scrapedAt": "2026-12-15T21:11:22.511Z"
+    "scrapedAt": "2026-12-15T23:15:30.586Z"
   },
   {
     "source": "KEGM",
@@ -997,7 +957,7 @@
     "sp1": "14.12.26",
     "time": "2026-12-14T22:50:00.000Z",
     "timestamp": 1797288600000,
-    "scrapedAt": "2026-12-15T21:11:22.512Z"
+    "scrapedAt": "2026-12-15T23:15:30.587Z"
   },
   {
     "source": "KEGM",
@@ -1017,67 +977,167 @@
     "sp1": "13.12.26",
     "time": "2026-12-15T01:49:00.000Z",
     "timestamp": 1797299340000,
-    "scrapedAt": "2026-12-15T21:11:22.514Z"
+    "scrapedAt": "2026-12-15T23:15:30.589Z"
   },
   {
     "source": "KEGM",
     "bogaz": "ÇANAKKALE",
     "yon": "KUZEY-GÜNEY",
     "hareket": "GEÇİŞE HAZIR",
-    "planlama": "GEÇİŞE HAZIR 15.12.26 20:54",
-    "name": "ISLAND STAR",
-    "len": "103,56",
-    "length": 103.56,
-    "type": "BULK CARRIER",
-    "pilotReq": "Hayır",
-    "pilotRequired": false,
-    "tug": "Hayır",
-    "tugRequired": false,
-    "sp2": "15.12.26",
-    "sp1": "15.12.26",
-    "time": "2026-12-15T20:54:00.000Z",
-    "timestamp": 1797368040000,
-    "scrapedAt": "2026-12-15T21:11:22.515Z"
-  },
-  {
-    "source": "KEGM",
-    "bogaz": "ÇANAKKALE",
-    "yon": "KUZEY-GÜNEY",
-    "hareket": "GEÇİŞE HAZIR",
-    "planlama": "GEÇİŞE HAZIR 15.12.26 22:57",
-    "name": "VIRGO STELLAR",
-    "len": "189,99",
-    "length": 189.99,
-    "type": "BULK CARRIER",
-    "pilotReq": "Hayır",
-    "pilotRequired": false,
-    "tug": "Hayır",
-    "tugRequired": false,
-    "sp2": "15.12.26",
-    "sp1": "15.12.26",
-    "time": "2026-12-15T22:57:00.000Z",
-    "timestamp": 1797375420000,
-    "scrapedAt": "2026-12-15T21:11:22.518Z"
-  },
-  {
-    "source": "KEGM",
-    "bogaz": "ÇANAKKALE",
-    "yon": "KUZEY-GÜNEY",
-    "hareket": "GEÇİŞE HAZIR",
-    "planlama": "GEÇİŞE HAZIR 15.12.26 23:46",
-    "name": "TIAN LI",
-    "len": "187,5",
-    "length": 187.5,
-    "type": "GENERAL CARGO",
+    "planlama": "GEÇİŞE HAZIR 15.12.26 23:58",
+    "name": "TRANS FJORD",
+    "len": "126",
+    "length": 126,
+    "type": "CHEMICAL TANKER",
     "pilotReq": "Evet",
     "pilotRequired": true,
     "tug": "Hayır",
     "tugRequired": false,
     "sp2": "15.12.26",
     "sp1": "15.12.26",
-    "time": "2026-12-15T23:46:00.000Z",
-    "timestamp": 1797378360000,
-    "scrapedAt": "2026-12-15T21:11:22.519Z"
+    "time": "2026-12-15T23:58:00.000Z",
+    "timestamp": 1797379080000,
+    "scrapedAt": "2026-12-15T23:15:30.591Z"
+  },
+  {
+    "source": "KEGM",
+    "bogaz": "ÇANAKKALE",
+    "yon": "KUZEY-GÜNEY",
+    "hareket": "GEÇİŞE HAZIR",
+    "planlama": "GEÇİŞE HAZIR 16.12.26 00:15",
+    "name": "MSC NORDIC F",
+    "len": "158,08",
+    "length": 158.08,
+    "type": "CONTAINER",
+    "pilotReq": "Hayır",
+    "pilotRequired": false,
+    "tug": "Hayır",
+    "tugRequired": false,
+    "sp2": "16.12.26",
+    "sp1": "15.12.26",
+    "time": "2026-12-16T00:15:00.000Z",
+    "timestamp": 1797380100000,
+    "scrapedAt": "2026-12-15T23:15:30.593Z"
+  },
+  {
+    "source": "KEGM",
+    "bogaz": "ÇANAKKALE",
+    "yon": "KUZEY-GÜNEY",
+    "hareket": "GEÇİŞE HAZIR",
+    "planlama": "GEÇİŞE HAZIR 16.12.26 00:54",
+    "name": "MANTA",
+    "len": "75,5",
+    "length": 75.5,
+    "type": "TUG",
+    "pilotReq": "Evet",
+    "pilotRequired": true,
+    "tug": "Hayır",
+    "tugRequired": false,
+    "sp2": "16.12.26",
+    "sp1": "14.12.26",
+    "time": "2026-12-16T00:54:00.000Z",
+    "timestamp": 1797382440000,
+    "scrapedAt": "2026-12-15T23:15:30.595Z"
+  },
+  {
+    "source": "KEGM",
+    "bogaz": "ÇANAKKALE",
+    "yon": "KUZEY-GÜNEY",
+    "hareket": "GEÇİŞE HAZIR",
+    "planlama": "GEÇİŞE HAZIR 16.12.26 00:56",
+    "name": "OCTO PRIME",
+    "len": "90,46",
+    "length": 90.46,
+    "type": "GENERAL CARGO",
+    "pilotReq": "Evet",
+    "pilotRequired": true,
+    "tug": "Hayır",
+    "tugRequired": false,
+    "sp2": "16.12.26",
+    "sp1": "14.12.26",
+    "time": "2026-12-16T00:56:00.000Z",
+    "timestamp": 1797382560000,
+    "scrapedAt": "2026-12-15T23:15:30.596Z"
+  },
+  {
+    "source": "KEGM",
+    "bogaz": "ÇANAKKALE",
+    "yon": "KUZEY-GÜNEY",
+    "hareket": "GEÇİŞE HAZIR",
+    "planlama": "GEÇİŞE HAZIR 16.12.26 01:06",
+    "name": "DENSA DENIZ",
+    "len": "121,68",
+    "length": 121.68,
+    "type": "CHEMICAL TANKER",
+    "pilotReq": "Hayır",
+    "pilotRequired": false,
+    "tug": "Hayır",
+    "tugRequired": false,
+    "sp2": "16.12.26",
+    "sp1": "16.12.26",
+    "time": "2026-12-16T01:06:00.000Z",
+    "timestamp": 1797383160000,
+    "scrapedAt": "2026-12-15T23:15:30.599Z"
+  },
+  {
+    "source": "KEGM",
+    "bogaz": "ÇANAKKALE",
+    "yon": "KUZEY-GÜNEY",
+    "hareket": "GEÇİŞE HAZIR",
+    "planlama": "GEÇİŞE HAZIR 16.12.26 01:37",
+    "name": "T.ESRA",
+    "len": "156,5",
+    "length": 156.5,
+    "type": "TANKER",
+    "pilotReq": "Evet",
+    "pilotRequired": true,
+    "tug": "Hayır",
+    "tugRequired": false,
+    "sp2": "16.12.26",
+    "sp1": "15.12.26",
+    "time": "2026-12-16T01:37:00.000Z",
+    "timestamp": 1797385020000,
+    "scrapedAt": "2026-12-15T23:15:30.601Z"
+  },
+  {
+    "source": "KEGM",
+    "bogaz": "ÇANAKKALE",
+    "yon": "KUZEY-GÜNEY",
+    "hareket": "GEÇİŞE HAZIR",
+    "planlama": "GEÇİŞE HAZIR 16.12.26 01:50",
+    "name": "ELEOUSSA",
+    "len": "190",
+    "length": 190,
+    "type": "GENERAL CARGO",
+    "pilotReq": "Evet",
+    "pilotRequired": true,
+    "tug": "Hayır",
+    "tugRequired": false,
+    "sp2": "16.12.26",
+    "sp1": "16.12.26",
+    "time": "2026-12-16T01:50:00.000Z",
+    "timestamp": 1797385800000,
+    "scrapedAt": "2026-12-15T23:15:30.603Z"
+  },
+  {
+    "source": "KEGM",
+    "bogaz": "ÇANAKKALE",
+    "yon": "KUZEY-GÜNEY",
+    "hareket": "GEÇİŞE HAZIR",
+    "planlama": "GEÇİŞE HAZIR 16.12.26 02:10",
+    "name": "SHELONA",
+    "len": "172,9",
+    "length": 172.9,
+    "type": "TANKER",
+    "pilotReq": "Evet",
+    "pilotRequired": true,
+    "tug": "Hayır",
+    "tugRequired": false,
+    "sp2": "16.12.26",
+    "sp1": "15.12.26",
+    "time": "2026-12-16T02:10:00.000Z",
+    "timestamp": 1797387000000,
+    "scrapedAt": "2026-12-15T23:15:30.604Z"
   },
   {
     "source": "KEGM",
@@ -1097,7 +1157,7 @@
     "sp1": "07.12.26",
     "time": "2026-12-08T07:34:00.000Z",
     "timestamp": 1796715240000,
-    "scrapedAt": "2026-12-15T21:11:24.791Z"
+    "scrapedAt": "2026-12-15T23:15:32.896Z"
   },
   {
     "source": "KEGM",
@@ -1117,47 +1177,7 @@
     "sp1": "",
     "time": "2026-12-12T06:20:00.000Z",
     "timestamp": 1797056400000,
-    "scrapedAt": "2026-12-15T21:11:24.793Z"
-  },
-  {
-    "source": "KEGM",
-    "bogaz": "ÇANAKKALE",
-    "yon": "KUZEY-GÜNEY",
-    "hareket": "BOĞAZDA",
-    "planlama": "BOĞAZDA 15.12.26 19:17",
-    "name": "SUMER",
-    "len": "182,55",
-    "length": 182.55,
-    "type": "CHEMICAL TANKER",
-    "pilotReq": "Evet",
-    "pilotRequired": true,
-    "tug": "Hayır",
-    "tugRequired": false,
-    "sp2": "15.12.26",
-    "sp1": "14.12.26",
-    "time": "2026-12-15T19:17:00.000Z",
-    "timestamp": 1797362220000,
-    "scrapedAt": "2026-12-15T21:11:24.796Z"
-  },
-  {
-    "source": "KEGM",
-    "bogaz": "ÇANAKKALE",
-    "yon": "KUZEY-GÜNEY",
-    "hareket": "BOĞAZDA",
-    "planlama": "BOĞAZDA 15.12.26 20:12",
-    "name": "NINA 1",
-    "len": "93,57",
-    "length": 93.57,
-    "type": "GENERAL CARGO",
-    "pilotReq": "Hayır",
-    "pilotRequired": false,
-    "tug": "Hayır",
-    "tugRequired": false,
-    "sp2": "15.12.26",
-    "sp1": "14.12.26",
-    "time": "2026-12-15T20:12:00.000Z",
-    "timestamp": 1797365520000,
-    "scrapedAt": "2026-12-15T21:11:24.798Z"
+    "scrapedAt": "2026-12-15T23:15:32.898Z"
   },
   {
     "source": "KEGM",
@@ -1177,147 +1197,7 @@
     "sp1": "14.12.26",
     "time": "2026-12-15T21:06:00.000Z",
     "timestamp": 1797368760000,
-    "scrapedAt": "2026-12-15T21:11:24.800Z"
-  },
-  {
-    "source": "KEGM",
-    "bogaz": "ÇANAKKALE",
-    "yon": "KUZEY-GÜNEY",
-    "hareket": "BOĞAZDA",
-    "planlama": "BOĞAZDA 15.12.26 21:25",
-    "name": "RC SPRING",
-    "len": "229,2",
-    "length": 229.2,
-    "type": "GENERAL CARGO",
-    "pilotReq": "Evet",
-    "pilotRequired": true,
-    "tug": "Hayır",
-    "tugRequired": false,
-    "sp2": "15.12.26",
-    "sp1": "15.12.26",
-    "time": "2026-12-15T21:25:00.000Z",
-    "timestamp": 1797369900000,
-    "scrapedAt": "2026-12-15T21:11:24.801Z"
-  },
-  {
-    "source": "KEGM",
-    "bogaz": "ÇANAKKALE",
-    "yon": "KUZEY-GÜNEY",
-    "hareket": "BOĞAZDA",
-    "planlama": "BOĞAZDA 15.12.26 21:30",
-    "name": "SNG EMİRA",
-    "len": "79,99",
-    "length": 79.99,
-    "type": "GENERAL CARGO",
-    "pilotReq": "Hayır",
-    "pilotRequired": false,
-    "tug": "Hayır",
-    "tugRequired": false,
-    "sp2": "15.12.26",
-    "sp1": "15.12.26",
-    "time": "2026-12-15T21:30:00.000Z",
-    "timestamp": 1797370200000,
-    "scrapedAt": "2026-12-15T21:11:24.803Z"
-  },
-  {
-    "source": "KEGM",
-    "bogaz": "ÇANAKKALE",
-    "yon": "KUZEY-GÜNEY",
-    "hareket": "BOĞAZDA",
-    "planlama": "BOĞAZDA 15.12.26 21:47",
-    "name": "ESENCE",
-    "len": "82,5",
-    "length": 82.5,
-    "type": "GENERAL CARGO",
-    "pilotReq": "Hayır",
-    "pilotRequired": false,
-    "tug": "Hayır",
-    "tugRequired": false,
-    "sp2": "15.12.26",
-    "sp1": "15.12.26",
-    "time": "2026-12-15T21:47:00.000Z",
-    "timestamp": 1797371220000,
-    "scrapedAt": "2026-12-15T21:11:24.804Z"
-  },
-  {
-    "source": "KEGM",
-    "bogaz": "ÇANAKKALE",
-    "yon": "KUZEY-GÜNEY",
-    "hareket": "BOĞAZDA",
-    "planlama": "BOĞAZDA 15.12.26 22:00",
-    "name": "FIGARO",
-    "len": "79,99",
-    "length": 79.99,
-    "type": "CONTAINER",
-    "pilotReq": "Evet",
-    "pilotRequired": true,
-    "tug": "Hayır",
-    "tugRequired": false,
-    "sp2": "15.12.26",
-    "sp1": "12.12.26",
-    "time": "2026-12-15T22:00:00.000Z",
-    "timestamp": 1797372000000,
-    "scrapedAt": "2026-12-15T21:11:24.806Z"
-  },
-  {
-    "source": "KEGM",
-    "bogaz": "ÇANAKKALE",
-    "yon": "KUZEY-GÜNEY",
-    "hareket": "BOĞAZDA",
-    "planlama": "BOĞAZDA 15.12.26 22:15",
-    "name": "SILVER TIGER",
-    "len": "182,55",
-    "length": 182.55,
-    "type": "CHEMICAL TANKER",
-    "pilotReq": "Evet",
-    "pilotRequired": true,
-    "tug": "Hayır",
-    "tugRequired": false,
-    "sp2": "14.12.26",
-    "sp1": "14.12.26",
-    "time": "2026-12-15T22:15:00.000Z",
-    "timestamp": 1797372900000,
-    "scrapedAt": "2026-12-15T21:11:24.808Z"
-  },
-  {
-    "source": "KEGM",
-    "bogaz": "ÇANAKKALE",
-    "yon": "KUZEY-GÜNEY",
-    "hareket": "BOĞAZDA",
-    "planlama": "BOĞAZDA 15.12.26 22:40",
-    "name": "CHEM NUUK",
-    "len": "144,18",
-    "length": 144.18,
-    "type": "CHEMICAL TANKER",
-    "pilotReq": "Evet",
-    "pilotRequired": true,
-    "tug": "Hayır",
-    "tugRequired": false,
-    "sp2": "15.12.26",
-    "sp1": "15.12.26",
-    "time": "2026-12-15T22:40:00.000Z",
-    "timestamp": 1797374400000,
-    "scrapedAt": "2026-12-15T21:11:24.809Z"
-  },
-  {
-    "source": "KEGM",
-    "bogaz": "ÇANAKKALE",
-    "yon": "KUZEY-GÜNEY",
-    "hareket": "BOĞAZDA",
-    "planlama": "BOĞAZDA 15.12.26 23:15",
-    "name": "CHEM PREMIER",
-    "len": "144,22",
-    "length": 144.22,
-    "type": "CHEMICAL TANKER",
-    "pilotReq": "Evet",
-    "pilotRequired": true,
-    "tug": "Hayır",
-    "tugRequired": false,
-    "sp2": "15.12.26",
-    "sp1": "15.12.26",
-    "time": "2026-12-15T23:15:00.000Z",
-    "timestamp": 1797376500000,
-    "scrapedAt": "2026-12-15T21:11:24.811Z"
+    "scrapedAt": "2026-12-15T23:15:32.900Z"
   },
   {
     "source": "KEGM",
@@ -1337,7 +1217,7 @@
     "sp1": "15.12.26",
     "time": "2026-12-15T23:20:00.000Z",
     "timestamp": 1797376800000,
-    "scrapedAt": "2026-12-15T21:11:24.813Z"
+    "scrapedAt": "2026-12-15T23:15:32.902Z"
   },
   {
     "source": "KEGM",
@@ -1357,7 +1237,127 @@
     "sp1": "15.12.26",
     "time": "2026-12-15T23:40:00.000Z",
     "timestamp": 1797378000000,
-    "scrapedAt": "2026-12-15T21:11:24.815Z"
+    "scrapedAt": "2026-12-15T23:15:32.904Z"
+  },
+  {
+    "source": "KEGM",
+    "bogaz": "ÇANAKKALE",
+    "yon": "KUZEY-GÜNEY",
+    "hareket": "BOĞAZDA",
+    "planlama": "BOĞAZDA 16.12.26 00:02",
+    "name": "MED BEYKOZ",
+    "len": "202,8",
+    "length": 202.8,
+    "type": "CONTAINER",
+    "pilotReq": "Evet",
+    "pilotRequired": true,
+    "tug": "Hayır",
+    "tugRequired": false,
+    "sp2": "15.12.26",
+    "sp1": "15.12.26",
+    "time": "2026-12-16T00:02:00.000Z",
+    "timestamp": 1797379320000,
+    "scrapedAt": "2026-12-15T23:15:32.906Z"
+  },
+  {
+    "source": "KEGM",
+    "bogaz": "ÇANAKKALE",
+    "yon": "KUZEY-GÜNEY",
+    "hareket": "BOĞAZDA",
+    "planlama": "BOĞAZDA 16.12.26 00:20",
+    "name": "ANNIE B",
+    "len": "222,14",
+    "length": 222.14,
+    "type": "CONTAINER",
+    "pilotReq": "Evet",
+    "pilotRequired": true,
+    "tug": "Hayır",
+    "tugRequired": false,
+    "sp2": "15.12.26",
+    "sp1": "15.12.26",
+    "time": "2026-12-16T00:20:00.000Z",
+    "timestamp": 1797380400000,
+    "scrapedAt": "2026-12-15T23:15:32.908Z"
+  },
+  {
+    "source": "KEGM",
+    "bogaz": "ÇANAKKALE",
+    "yon": "KUZEY-GÜNEY",
+    "hareket": "BOĞAZDA",
+    "planlama": "BOĞAZDA 16.12.26 00:35",
+    "name": "GOLDEN NOUR",
+    "len": "177,48",
+    "length": 177.48,
+    "type": "GENERAL CARGO",
+    "pilotReq": "Hayır",
+    "pilotRequired": false,
+    "tug": "Hayır",
+    "tugRequired": false,
+    "sp2": "15.12.26",
+    "sp1": "15.12.26",
+    "time": "2026-12-16T00:35:00.000Z",
+    "timestamp": 1797381300000,
+    "scrapedAt": "2026-12-15T23:15:32.909Z"
+  },
+  {
+    "source": "KEGM",
+    "bogaz": "ÇANAKKALE",
+    "yon": "KUZEY-GÜNEY",
+    "hareket": "BOĞAZDA",
+    "planlama": "BOĞAZDA 16.12.26 00:45",
+    "name": "KING ISLAND",
+    "len": "177",
+    "length": 177,
+    "type": "BULK CARRIER",
+    "pilotReq": "Evet",
+    "pilotRequired": true,
+    "tug": "Hayır",
+    "tugRequired": false,
+    "sp2": "15.12.26",
+    "sp1": "15.12.26",
+    "time": "2026-12-16T00:45:00.000Z",
+    "timestamp": 1797381900000,
+    "scrapedAt": "2026-12-15T23:15:32.912Z"
+  },
+  {
+    "source": "KEGM",
+    "bogaz": "ÇANAKKALE",
+    "yon": "KUZEY-GÜNEY",
+    "hareket": "BOĞAZDA",
+    "planlama": "BOĞAZDA 16.12.26 00:55",
+    "name": "LODESTAR ADVENTURE",
+    "len": "136,4",
+    "length": 136.4,
+    "type": "CONTAINER",
+    "pilotReq": "Evet",
+    "pilotRequired": true,
+    "tug": "Hayır",
+    "tugRequired": false,
+    "sp2": "15.12.26",
+    "sp1": "15.12.26",
+    "time": "2026-12-16T00:55:00.000Z",
+    "timestamp": 1797382500000,
+    "scrapedAt": "2026-12-15T23:15:32.914Z"
+  },
+  {
+    "source": "KEGM",
+    "bogaz": "ÇANAKKALE",
+    "yon": "KUZEY-GÜNEY",
+    "hareket": "BOĞAZDA",
+    "planlama": "BOĞAZDA 16.12.26 01:55",
+    "name": "STELIOS B",
+    "len": "196",
+    "length": 196,
+    "type": "GENERAL CARGO",
+    "pilotReq": "Evet",
+    "pilotRequired": true,
+    "tug": "Hayır",
+    "tugRequired": false,
+    "sp2": "15.12.26",
+    "sp1": "14.12.26",
+    "time": "2026-12-16T01:55:00.000Z",
+    "timestamp": 1797386100000,
+    "scrapedAt": "2026-12-15T23:15:32.916Z"
   },
   {
     "source": "KEGM",
@@ -1377,7 +1377,7 @@
     "sp1": "15.12.26",
     "time": "2026-12-16T03:30:00.000Z",
     "timestamp": 1797391800000,
-    "scrapedAt": "2026-12-15T21:11:27.411Z"
+    "scrapedAt": "2026-12-15T23:15:35.171Z"
   },
   {
     "source": "KEGM",
@@ -1397,7 +1397,7 @@
     "sp1": "15.12.26",
     "time": "2026-12-16T03:50:00.000Z",
     "timestamp": 1797393000000,
-    "scrapedAt": "2026-12-15T21:11:27.413Z"
+    "scrapedAt": "2026-12-15T23:15:35.173Z"
   },
   {
     "source": "KEGM",
@@ -1417,7 +1417,7 @@
     "sp1": "15.12.26",
     "time": "2026-12-16T04:10:00.000Z",
     "timestamp": 1797394200000,
-    "scrapedAt": "2026-12-15T21:11:27.415Z"
+    "scrapedAt": "2026-12-15T23:15:35.174Z"
   },
   {
     "source": "KEGM",
@@ -1437,7 +1437,7 @@
     "sp1": "15.12.26",
     "time": "2026-12-16T04:30:00.000Z",
     "timestamp": 1797395400000,
-    "scrapedAt": "2026-12-15T21:11:27.417Z"
+    "scrapedAt": "2026-12-15T23:15:35.176Z"
   },
   {
     "source": "KEGM",
@@ -1457,7 +1457,7 @@
     "sp1": "15.12.26",
     "time": "2026-12-16T04:50:00.000Z",
     "timestamp": 1797396600000,
-    "scrapedAt": "2026-12-15T21:11:27.419Z"
+    "scrapedAt": "2026-12-15T23:15:35.178Z"
   },
   {
     "source": "KEGM",
@@ -1477,7 +1477,7 @@
     "sp1": "14.12.26",
     "time": "2026-12-16T05:10:00.000Z",
     "timestamp": 1797397800000,
-    "scrapedAt": "2026-12-15T21:11:27.421Z"
+    "scrapedAt": "2026-12-15T23:15:35.180Z"
   },
   {
     "source": "KEGM",
@@ -1497,7 +1497,7 @@
     "sp1": "14.12.26",
     "time": "2026-12-16T05:30:00.000Z",
     "timestamp": 1797399000000,
-    "scrapedAt": "2026-12-15T21:11:27.422Z"
+    "scrapedAt": "2026-12-15T23:15:35.182Z"
   },
   {
     "source": "KEGM",
@@ -1517,7 +1517,7 @@
     "sp1": "11.12.26",
     "time": "2026-12-16T05:50:00.000Z",
     "timestamp": 1797400200000,
-    "scrapedAt": "2026-12-15T21:11:27.424Z"
+    "scrapedAt": "2026-12-15T23:15:35.184Z"
   },
   {
     "source": "KEGM",
@@ -1537,7 +1537,7 @@
     "sp1": "14.12.26",
     "time": "2026-12-16T06:10:00.000Z",
     "timestamp": 1797401400000,
-    "scrapedAt": "2026-12-15T21:11:27.425Z"
+    "scrapedAt": "2026-12-15T23:15:35.186Z"
   },
   {
     "source": "KEGM",
@@ -1557,7 +1557,7 @@
     "sp1": "11.12.26",
     "time": "2026-12-16T06:30:00.000Z",
     "timestamp": 1797402600000,
-    "scrapedAt": "2026-12-15T21:11:27.427Z"
+    "scrapedAt": "2026-12-15T23:15:35.188Z"
   },
   {
     "source": "KEGM",
@@ -1577,7 +1577,7 @@
     "sp1": "15.12.26",
     "time": "2026-12-16T06:50:00.000Z",
     "timestamp": 1797403800000,
-    "scrapedAt": "2026-12-15T21:11:27.428Z"
+    "scrapedAt": "2026-12-15T23:15:35.190Z"
   },
   {
     "source": "KEGM",
@@ -1597,7 +1597,7 @@
     "sp1": "13.12.26",
     "time": "2026-12-14T16:39:00.000Z",
     "timestamp": 1797266340000,
-    "scrapedAt": "2026-12-15T21:11:29.699Z"
+    "scrapedAt": "2026-12-15T23:15:37.551Z"
   },
   {
     "source": "KEGM",
@@ -1617,7 +1617,7 @@
     "sp1": "13.12.26",
     "time": "2026-12-14T16:56:00.000Z",
     "timestamp": 1797267360000,
-    "scrapedAt": "2026-12-15T21:11:29.701Z"
+    "scrapedAt": "2026-12-15T23:15:37.553Z"
   },
   {
     "source": "KEGM",
@@ -1637,7 +1637,7 @@
     "sp1": "11.12.26",
     "time": "2026-12-14T18:46:00.000Z",
     "timestamp": 1797273960000,
-    "scrapedAt": "2026-12-15T21:11:29.703Z"
+    "scrapedAt": "2026-12-15T23:15:37.556Z"
   },
   {
     "source": "KEGM",
@@ -1657,7 +1657,7 @@
     "sp1": "14.12.26",
     "time": "2026-12-15T15:10:00.000Z",
     "timestamp": 1797347400000,
-    "scrapedAt": "2026-12-15T21:11:29.705Z"
+    "scrapedAt": "2026-12-15T23:15:37.558Z"
   },
   {
     "source": "KEGM",
@@ -1677,7 +1677,7 @@
     "sp1": "10.12.26",
     "time": "2026-12-15T15:18:00.000Z",
     "timestamp": 1797347880000,
-    "scrapedAt": "2026-12-15T21:11:29.707Z"
+    "scrapedAt": "2026-12-15T23:15:37.560Z"
   },
   {
     "source": "KEGM",
@@ -1697,7 +1697,7 @@
     "sp1": "14.12.26",
     "time": "2026-12-15T16:04:00.000Z",
     "timestamp": 1797350640000,
-    "scrapedAt": "2026-12-15T21:11:29.709Z"
+    "scrapedAt": "2026-12-15T23:15:37.563Z"
   },
   {
     "source": "KEGM",
@@ -1717,7 +1717,7 @@
     "sp1": "15.12.26",
     "time": "2026-12-15T16:07:00.000Z",
     "timestamp": 1797350820000,
-    "scrapedAt": "2026-12-15T21:11:29.710Z"
+    "scrapedAt": "2026-12-15T23:15:37.565Z"
   },
   {
     "source": "KEGM",
@@ -1737,7 +1737,7 @@
     "sp1": "14.12.26",
     "time": "2026-12-15T18:18:00.000Z",
     "timestamp": 1797358680000,
-    "scrapedAt": "2026-12-15T21:11:29.711Z"
+    "scrapedAt": "2026-12-15T23:15:37.567Z"
   },
   {
     "source": "KEGM",
@@ -1757,7 +1757,7 @@
     "sp1": "15.12.26",
     "time": "2026-12-15T19:14:00.000Z",
     "timestamp": 1797362040000,
-    "scrapedAt": "2026-12-15T21:11:29.713Z"
+    "scrapedAt": "2026-12-15T23:15:37.569Z"
   },
   {
     "source": "KEGM",
@@ -1777,7 +1777,7 @@
     "sp1": "15.12.26",
     "time": "2026-12-15T20:00:00.000Z",
     "timestamp": 1797364800000,
-    "scrapedAt": "2026-12-15T21:11:29.715Z"
+    "scrapedAt": "2026-12-15T23:15:37.571Z"
   },
   {
     "source": "KEGM",
@@ -1797,7 +1797,7 @@
     "sp1": "15.12.26",
     "time": "2026-12-15T22:01:00.000Z",
     "timestamp": 1797372060000,
-    "scrapedAt": "2026-12-15T21:11:29.716Z"
+    "scrapedAt": "2026-12-15T23:15:37.573Z"
   },
   {
     "source": "KEGM",
@@ -1817,47 +1817,27 @@
     "sp1": "15.12.26",
     "time": "2026-12-15T22:25:00.000Z",
     "timestamp": 1797373500000,
-    "scrapedAt": "2026-12-15T21:11:29.718Z"
+    "scrapedAt": "2026-12-15T23:15:37.575Z"
   },
   {
     "source": "KEGM",
     "bogaz": "İSTANBUL",
-    "yon": "KUZEY-GÜNEY",
-    "hareket": "PLAN. GEÇİŞ",
-    "planlama": "PLAN. GEÇİŞ 16.12.26 00:30",
-    "name": "ADMIRAL MARS",
-    "len": "125,16",
-    "length": 125.16,
-    "type": "CONTAINER",
-    "pilotReq": "Evet",
-    "pilotRequired": true,
-    "tug": "Hayır",
-    "tugRequired": false,
-    "sp2": "15.12.26",
-    "sp1": "15.12.26",
-    "time": "2026-12-16T00:30:00.000Z",
-    "timestamp": 1797381000000,
-    "scrapedAt": "2026-12-15T21:11:34.412Z"
-  },
-  {
-    "source": "KEGM",
-    "bogaz": "İSTANBUL",
-    "yon": "KUZEY-GÜNEY",
-    "hareket": "PLAN. GEÇİŞ",
-    "planlama": "PLAN. GEÇİŞ 16.12.26 01:30",
-    "name": "POSEIDON GAS",
-    "len": "99,57",
-    "length": 99.57,
+    "yon": "GÜNEY-KUZEY",
+    "hareket": "GEÇİŞE HAZIR",
+    "planlama": "GEÇİŞE HAZIR 16.12.26 00:37",
+    "name": "KEMPTON",
+    "len": "99,97",
+    "length": 99.97,
     "type": "LPG TANKER",
     "pilotReq": "Evet",
     "pilotRequired": true,
     "tug": "Hayır",
     "tugRequired": false,
-    "sp2": "15.12.26",
+    "sp2": "16.12.26",
     "sp1": "15.12.26",
-    "time": "2026-12-16T01:30:00.000Z",
-    "timestamp": 1797384600000,
-    "scrapedAt": "2026-12-15T21:11:34.413Z"
+    "time": "2026-12-16T00:37:00.000Z",
+    "timestamp": 1797381420000,
+    "scrapedAt": "2026-12-15T23:15:37.578Z"
   },
   {
     "source": "KEGM",
@@ -1877,7 +1857,7 @@
     "sp1": "17.07.26",
     "time": "2026-12-03T22:14:00.000Z",
     "timestamp": 1796336040000,
-    "scrapedAt": "2026-12-15T21:11:36.660Z"
+    "scrapedAt": "2026-12-15T23:15:44.661Z"
   },
   {
     "source": "KEGM",
@@ -1897,7 +1877,7 @@
     "sp1": "11.12.26",
     "time": "2026-12-15T22:34:00.000Z",
     "timestamp": 1797374040000,
-    "scrapedAt": "2026-12-15T21:11:36.662Z"
+    "scrapedAt": "2026-12-15T23:15:44.665Z"
   },
   {
     "source": "KEGM",
@@ -1917,6 +1897,66 @@
     "sp1": "07.12.26",
     "time": "2026-12-15T22:58:00.000Z",
     "timestamp": 1797375480000,
-    "scrapedAt": "2026-12-15T21:11:36.663Z"
+    "scrapedAt": "2026-12-15T23:15:44.667Z"
+  },
+  {
+    "source": "KEGM",
+    "bogaz": "İSTANBUL",
+    "yon": "KUZEY-GÜNEY",
+    "hareket": "GEÇİŞE HAZIR",
+    "planlama": "GEÇİŞE HAZIR 16.12.26 01:44",
+    "name": "SERVET ANA",
+    "len": "178,7",
+    "length": 178.7,
+    "type": "GENERAL CARGO",
+    "pilotReq": "Evet",
+    "pilotRequired": true,
+    "tug": "Hayır",
+    "tugRequired": false,
+    "sp2": "15.12.26",
+    "sp1": "14.12.26",
+    "time": "2026-12-16T01:44:00.000Z",
+    "timestamp": 1797385440000,
+    "scrapedAt": "2026-12-15T23:15:44.669Z"
+  },
+  {
+    "source": "KEGM",
+    "bogaz": "İSTANBUL",
+    "yon": "KUZEY-GÜNEY",
+    "hareket": "GEÇİŞE HAZIR",
+    "planlama": "GEÇİŞE HAZIR 16.12.26 01:59",
+    "name": "OMEGA STAR",
+    "len": "103,5",
+    "length": 103.5,
+    "type": "LIVESTOCK CARRIER",
+    "pilotReq": "Hayır",
+    "pilotRequired": false,
+    "tug": "Hayır",
+    "tugRequired": false,
+    "sp2": "16.12.26",
+    "sp1": "15.12.26",
+    "time": "2026-12-16T01:59:00.000Z",
+    "timestamp": 1797386340000,
+    "scrapedAt": "2026-12-15T23:15:44.670Z"
+  },
+  {
+    "source": "KEGM",
+    "bogaz": "İSTANBUL",
+    "yon": "KUZEY-GÜNEY",
+    "hareket": "BOĞAZDA",
+    "planlama": "BOĞAZDA 16.12.26 01:30",
+    "name": "POSEIDON GAS",
+    "len": "99,57",
+    "length": 99.57,
+    "type": "LPG TANKER",
+    "pilotReq": "Evet",
+    "pilotRequired": true,
+    "tug": "Hayır",
+    "tugRequired": false,
+    "sp2": "15.12.26",
+    "sp1": "15.12.26",
+    "time": "2026-12-16T01:30:00.000Z",
+    "timestamp": 1797384600000,
+    "scrapedAt": "2026-12-15T23:15:46.871Z"
   }
 ]
